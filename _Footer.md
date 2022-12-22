@@ -1,7 +1,7 @@
+[StableDiffusion Houdini](../)
+
 [Wiki Home](./)
 
-    [Wiki Home](./Parameters)
+* [Parameters](./Parameters)
 
-    [Wiki Home](./Setup-DreamStudio-Server)
-
-[StableDiffusion Houdini](../)
+* [Setup-DreamStudio-Server](./Setup-DreamStudio-Server)
