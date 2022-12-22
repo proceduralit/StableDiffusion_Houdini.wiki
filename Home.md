@@ -1,0 +1,3 @@
+### Welcome to the StableDiffusion_Houdini wiki!
+
+This is a Houdini tool that submits the render output as the init_image and with getting help from PDG, enables artists to easily define variations on the Stable Diffusion parameters like Sampling Method, Steps, Prompt Strength, and Noise Strength. 
