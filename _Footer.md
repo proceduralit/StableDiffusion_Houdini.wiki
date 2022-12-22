@@ -4,4 +4,4 @@
 
 * [Parameters](./Parameters)
 
-* [Setup-DreamStudio-Server](./Setup-DreamStudio-Server)
+* [Setup DreamStudio Server](./Setup-DreamStudio-Server)
