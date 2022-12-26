@@ -21,8 +21,4 @@ After tweaking the SD parameters, the result won't change if the viewer is open.
 ### Renderer Mode (Viewport - Mantra)
 The init_image could be rendered by either Mantra or OpenGL. OpenGL is close to the viewport and is faster.
 
-### Frame Range
-The init_image could be a one-frame or a multi.
-
-### Image Resolution
-The numbers are a multiple of 64
+The others are the general rendering parameters and you can read the Mantra documentation if you need to know more.
