@@ -1,5 +1,3 @@
-# Parameters
-
 ## Generate (PDG)
 ![](https://github.com/proceduralit/StableDiffusion_Houdini_WIP/blob/main/doc_files/parms_topSection.jpg)
 
