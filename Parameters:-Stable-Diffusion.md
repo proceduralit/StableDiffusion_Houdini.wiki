@@ -7,3 +7,7 @@ A folder to save the stable diffusion outputs.
 The server that runs the stable diffusion. Right now the tool only supports the DreamStudio server. 
 
 [Please check this page if you need to know the server setup process](./Setup-DreamStudio-Server)
+
+## Stable Diffusion Parameters
+### Prompt - Sampling Method - Seed - Steps - CFG - Noise Strength 
+These are the parameters that are common to all the stable diffusion servers and you can easily find information about them on the internet.
