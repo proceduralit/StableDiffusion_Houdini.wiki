@@ -2,7 +2,7 @@ You can check the result of the stable diffusion by clicking on each PDG work_it
 
 ![](https://github.com/proceduralit/StableDiffusion_Houdini_WIP/blob/main/doc_files/parms_ouputDetailsPDGInfo.jpg)
 
-You can see these details in the output image as well.
+You can see these details in the output viewer window as well.
 
 ![](https://github.com/proceduralit/StableDiffusion_Houdini_WIP/blob/main/doc_files/parms_ouputDetails.jpg)
 
