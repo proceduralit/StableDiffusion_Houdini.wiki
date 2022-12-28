@@ -1,5 +1,12 @@
 ### Welcome to the StableDiffusion_Houdini wiki!
 
+* Parameters
+* * [init_image](./Parameters:-init_image)
+* * [Stable Diffusion](./Parameters:-Stable-Diffusion)
+* * [Output Details](./Parameters---init_image)
+
+* [Setup DreamStudio Server](./Setup-DreamStudio-Server)
+
 ![](https://github.com/proceduralit/StableDiffusion_Houdini_WIP/blob/main/doc_files/DS_cityA.jpg)
 ![](https://github.com/proceduralit/StableDiffusion_Houdini_WIP/blob/main/doc_files/DS_cityB.jpg)
 
