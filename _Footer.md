@@ -1,15 +1,5 @@
-<a href="https://www.youtube.com/@Proceduralit" target="_blank">
-<img src="https://github.com/proceduralit/StableDiffusion_Houdini_WIP/blob/main/doc_files/youtube-logo.png" 
-alt="IMAGE ALT TEXT HERE" width="70" height="30" border="10" /></a>
-
-<a href="https://www.linkedin.com/in/t-mohsen/" target="_blank">
-<img src="https://github.com/proceduralit/StableDiffusion_Houdini_WIP/blob/main/doc_files/linkedin-logo.png" 
-alt="IMAGE ALT TEXT HERE" width="100" height="30" border="10" /></a>
-
-<a href="https://mohsen-t.artstation.com/" target="_blank">
-<img src="https://github.com/proceduralit/StableDiffusion_Houdini_WIP/blob/main/doc_files/logo-artstation.png" 
-alt="IMAGE ALT TEXT HERE" width="150" height="30" border="10" /></a>
-
-<a href="https://www.orbolt.com/user/144667532" target="_blank">
-<img src="https://github.com/proceduralit/StableDiffusion_Houdini_WIP/blob/main/doc_files/orbolt-logo.png" 
-alt="IMAGE ALT TEXT HERE" width="130" height="30" border="10" /></a>
+## 🔗 Links
+[![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/t-mohsen/)
+[![Youtube](https://img.shields.io/badge/YOUTUBE-red?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@Proceduralit)
+[![ArtStation](https://img.shields.io/badge/ARTSTATION-black?style=for-the-badge&logo=artstation&logoColor=blue)](https://mohsen-t.artstation.com)
+[![Orbolt](https://img.shields.io/badge/-Orbolt-orange)](https://www.orbolt.com/user/144667532)
