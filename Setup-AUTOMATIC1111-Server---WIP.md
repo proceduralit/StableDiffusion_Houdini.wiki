@@ -8,6 +8,9 @@ After the installation gets done, you can launch the Web-UI page in a browser to
 ## IMG
 ![](https://github.com/proceduralit/StableDiffusion_Houdini_WIP/blob/main/doc_files/automatic1111_page.jpg)
 
-Also check the StableDiffusion Checkpoints list to ensure all the installed checkpoint are there.
+Also, check the StableDiffusion Checkpoints list to ensure all the installed checkpoints are there.
+
+## IMG
+![](https://github.com/proceduralit/StableDiffusion_Houdini_WIP/blob/main/doc_files/automatic1111_checkpoints.jpg)
 ***
 
