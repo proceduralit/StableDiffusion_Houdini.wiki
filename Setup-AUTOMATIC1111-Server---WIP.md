@@ -13,4 +13,6 @@ Also, check the StableDiffusion Checkpoints list to ensure all the installed che
 ## IMG
 ![](https://github.com/proceduralit/StableDiffusion_Houdini_WIP/blob/main/doc_files/automatic1111_checkpoints.jpg)
 ***
-
+Now, copy the webpage URL with the port into the HDA's URL field.
+## IMG
+![](https://github.com/proceduralit/StableDiffusion_Houdini_WIP/blob/main/doc_files/automatic1111_checkpoints.jpg)
