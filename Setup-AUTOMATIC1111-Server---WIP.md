@@ -1,10 +1,13 @@
-With version 2.0 of the tool, you can install the AUTOMATIC1111 server on your PC and connect the HDA to the local server.
+With version 2.0 of the tool, you can install the AUTOMATIC1111 server on your PC and connect the HDA to the local server. Also, ensure you have installed the model checkpoints needed for the SD process.
 
-AUTOMATIC1111 repo:
-
-https://github.com/AUTOMATIC1111/stable-diffusion-webui
-
-Also, make sure you have installed the model checkpoints that you need for the SD process. 
+[AUTOMATIC1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui)
 
 [Dependencies](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Dependencies)
+
+After the installation gets done, you can launch the Web-UI page in a browser to ensure the server is running correctly.
+## IMG
+![](https://github.com/proceduralit/StableDiffusion_Houdini_WIP/blob/main/doc_files/automatic1111_page.jpg)
+
+Also check the StableDiffusion Checkpoints list to ensure all the installed checkpoint are there.
+***
 
