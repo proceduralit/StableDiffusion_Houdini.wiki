@@ -6,7 +6,5 @@ https://github.com/AUTOMATIC1111/stable-diffusion-webui
 
 Also, make sure you have installed the model checkpoints that you need for the SD process. 
 
-    * https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Dependencies
-    * https://github.com/Stability-AI/stablediffusion
-
+[Dependencies](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Dependencies)
 
