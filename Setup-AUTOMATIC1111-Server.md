@@ -1,0 +1,1 @@
+With version 2.0 of the tool, you can install the AUTOMATIC1111 server on your PC and connect the HDA to the local server.
