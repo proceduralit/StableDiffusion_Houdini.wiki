@@ -6,6 +6,7 @@
 * * [Output Details](./Parameters:-Output-Details)
 
 * [Setup DreamStudio Server](./Setup-DreamStudio-Server)
+* [Setup AUTOMATIC1111 Server](./Setup-AUTOMATIC1111-Server)
 
 ![](https://github.com/proceduralit/StableDiffusion_Houdini_WIP/blob/main/doc_files/DS_cityA.jpg)
 ![](https://github.com/proceduralit/StableDiffusion_Houdini_WIP/blob/main/doc_files/DS_cityB.jpg)
