@@ -6,3 +6,4 @@
 * * [Output Details](./Parameters:-Output-Details)
 
 * [Setup DreamStudio Server](./Setup-DreamStudio-Server)
+* [Setup AUTOMATIC1111 Server](./Setup-AUTOMATIC1111-Server)
