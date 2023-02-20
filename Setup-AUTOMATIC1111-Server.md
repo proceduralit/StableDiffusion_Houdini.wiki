@@ -8,6 +8,10 @@ With version 2.0 of the tool, you can install the AUTOMATIC1111 server on your P
 
 After the installation gets done, you can launch the Web-UI page in a browser to ensure the server is running correctly.
 
+### Make sure you have enabled the API mode on your local server.
+https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/API
+
+
 ![](https://github.com/proceduralit/StableDiffusion_Houdini_WIP/blob/main/doc_files/automatic1111_page.jpg)
 
 Also, check the StableDiffusion Checkpoints list to ensure all the installed checkpoints are there.
